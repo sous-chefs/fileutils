@@ -3,6 +3,13 @@
 This file is used to list changes made in each version of the COOKBOOK_NAME
 cookbook.
 
+## [2.1.19](https://github.com/sous-chefs/fileutils/compare/v2.1.18...v2.1.19) (2026-12-07)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([054aec1](https://github.com/sous-chefs/fileutils/commit/054aec168bd36b71b2b419a5b2fa06fe3d2640ec))
+
 ## [2.1.18](https://github.com/sous-chefs/fileutils/compare/v2.1.17...v2.1.18) (2025-10-30)
 
 
